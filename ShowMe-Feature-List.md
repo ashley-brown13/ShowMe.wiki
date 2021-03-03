@@ -17,7 +17,7 @@ ShowMe, a Goodreads clone, is a website for users to explore television shows, r
 
 ## 4. Showshelves
 * Logged in users can save their want to watch, currently watched, and previously watched to their Showshelf.
-* Logged in users can save multiple shelves.
+* Logged in users can create multiple shelves.
 
 ## 5. Reviews
 * Logged in users can post reviews for shows.
