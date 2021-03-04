@@ -65,28 +65,28 @@ pages to allow me to visit the site as a guest without signing up or logging in.
 ### Finding Shows
 * As a logged in or logged out user, I want to be able to find a show by title.
   * When I am on any page:
-    * I can use the nav-search bar to search for a specific show
+    * I can use the nav-search bar to search for a specific show.
       * So that I can see the show information, a trailer, and reviews.
 
 ### Reviewing Shows
 * As a logged in user, I want to be able to review a show.
   * When I am on /show/:id page:
-    * I can click "Write a Review" to post a review of the show
-      * So that the world can know my opinion
-* As a logged out user, I want to be able to see a show's reviews
+    * I can click "Write a Review" to post a review of the show.
+      * So that the world can know my opinion.
+* As a logged out user, I want to be able to see a show's reviews.
   * When I am on /show/:id page:
-    * I can scroll down and view reviews
-      * So that I can decide whether or not the show is worth viewing
+    * I can scroll down and view reviews.
+      * So that I can decide whether or not the show is worth viewing.
 
 ### Rating Shows
 * As a logged in user, I want to be able to rate a show.
   * When I am on /show/:id page:
-    * I can click the desired amount of stars
-      * So that I can help other users determine if they want to watch something
+    * I can click the desired amount of stars.
+      * So that I can help other users determine if they want to watch something.
 * As a logged out user, I want to be able to see a show's average rating
   * When I am on /show/:id page:
-    * I can view the rating underneath the show's picture
-      * So that I can decide whether or not the show is worth viewing
+    * I can view the rating underneath the show's picture.
+      * So that I can decide whether or not the show is worth viewing.
 
 
 
