@@ -35,6 +35,65 @@ pages to allow me to visit the site as a guest without signing up or logging in.
 
 # Shows
 
+### Create ShowShelves
+* As a logged in user, I want to be able to create new ShowShelves.
+  * When I'm on the /new-showshelf page:
+    * I can name and submit a new ShowShelf.
+      * So that I can store shows in an organized fashion.
+
+### Adding to ShowShelves
+* As a logged in user, I want to be able to add to a ShowShelf.
+  * When I am on any /show/:id page, the /users/showshelf/:id page, or the / page:
+    * I can use the dropdown selection to select a specific shelf.
+      * So that I can add the show to the desired shelf.
+
+### Updating ShowShelves
+* As a logged in user, I want to edit my shelves through the ShowShelf page and the button located on all show pages.
+  * When I'm on the /users/:id/showshelf pages:
+    * I can click edit to make permanent changes to any of my saved shows.
+      * So that I can fix any errors to my shelf choices.
+  * When I'm on the /show/:id page:
+    * I can move or delete shows between shelves.
+      * So that I can keep my shelves up-to-date.
+
+### Deleting ShowShelves
+* As a logged in user, I want to delete my shelves through the ShowShelf page
+  * When I'm on the users/showshelf/edit page:
+    * I can delete using the appropriate button.
+      * So that I can keep my shelves library free of clutter.
+
+### Finding Shows
+* As a logged in or logged out user, I want to be able to find a show by title.
+  * When I am on any page:
+    * I can use the nav-search bar to search for a specific show
+      * So that I can see the show information, a trailer, and reviews.
+
+### Reviewing Shows
+* As a logged in user, I want to be able to review a show.
+  * When I am on /show/:id page:
+    * I can click "Write a Review" to post a review of the show
+      * So that the world can know my opinion
+* As a logged out user, I want to be able to see a show's reviews
+  * When I am on /show/:id page:
+    * I can scroll down and view reviews
+      * So that I can decide whether or not the show is worth viewing
+
+### Rating Shows
+* As a logged in user, I want to be able to rate a show.
+  * When I am on /show/:id page:
+    * I can click the desired amount of stars
+      * So that I can help other users determine if they want to watch something
+* As a logged out user, I want to be able to see a show's average rating
+  * When I am on /show/:id page:
+    * I can view the rating underneath the show's picture
+      * So that I can decide whether or not the show is worth viewing
+
+
+
+
+
+
+
 
 
 
