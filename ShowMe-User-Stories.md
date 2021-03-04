@@ -35,6 +35,14 @@ pages to allow me to visit the site as a guest without signing up or logging in.
 
 # Shows
 
+### Finding Shows
+* As a logged in or logged out user, I want to be able to find a show by title.
+  * When I am on any page:
+    * I can use the nav-search bar to search for a specific show.
+      * So that I can see the show information, a trailer, and reviews.
+
+# ShowShelves
+
 ### Create ShowShelves
 * As a logged in user, I want to be able to create new ShowShelves.
   * When I'm on the /new-showshelf page:
@@ -62,11 +70,7 @@ pages to allow me to visit the site as a guest without signing up or logging in.
     * I can delete using the appropriate button.
       * So that I can keep my shelves library free of clutter.
 
-### Finding Shows
-* As a logged in or logged out user, I want to be able to find a show by title.
-  * When I am on any page:
-    * I can use the nav-search bar to search for a specific show.
-      * So that I can see the show information, a trailer, and reviews.
+# Reviews
 
 ### Reviewing Shows
 * As a logged in user, I want to be able to review a show.
