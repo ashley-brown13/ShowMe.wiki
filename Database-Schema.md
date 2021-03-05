@@ -37,8 +37,8 @@
 | ----------- | ----------- | --------- |
 | id          | int         | not null, primary key |
 | title   | string(50)      | not null          |
-| comment   | string      | not null          |
-| rating   | integer     | not null          |
+| comment   | string      |          |
+| rating   | integer     |          |
 | userId      | integer     | not null, foreign key |
 | showId      | integer     | not null, foreign key |
 | createdAt | datetime | not null |
