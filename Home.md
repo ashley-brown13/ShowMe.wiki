@@ -1,1 +1,1 @@
-Welcome to the good-shows wiki!
+Welcome to the ShowMe wiki!
