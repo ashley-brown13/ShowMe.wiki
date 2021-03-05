@@ -14,7 +14,7 @@
 | ----------- | ----------- | --------- |
 | id          | int         | not null, primary key |
 | title   | string(70)      | not null, unique          |
-| synopsis      | text     | not null, unique |
+| synopsis      | text     | not null |
 | yearRelease | integer | not null
 | numberOfSeasons  | integer       | not null |      
 | genre      | string    | not null |
