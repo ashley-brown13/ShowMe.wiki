@@ -33,3 +33,8 @@ This page displays individual Reviews with associated ratings, as well as a navi
 * GET /reviews/:id
 * PUT /reviews/:id/
 * DELETE /reviews/:id/
+
+## /showshelves
+For a logged, in user, this page displays individual showshelves with a delete button, as well as a navigation bar with login/signup or logout buttons
+* GET /showshelves
+* DELETE /showshelves/:id
