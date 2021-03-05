@@ -21,7 +21,7 @@
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 
-## **ShowShelfs**
+## **ShowShelves**
 |Column Name  | Data Type   | Details   |
 | ----------- | ----------- | --------- |
 | id          | int         | not null, primary key |
@@ -59,7 +59,7 @@
 * userId references Users table
 * showId references Shows table
 
-## **showShelfsShows**
+## **showShelvesShows**
 |Column Name  | Data Type   | Details   |
 | ----------- | ----------- | --------- |
 | id          | int         | not null, primary key |
