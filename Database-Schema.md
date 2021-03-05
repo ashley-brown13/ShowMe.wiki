@@ -56,6 +56,9 @@
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 
+* userId references users table
+* showId references shows table
+
 ## **showShelfsShows**
 |Column Name  | Data Type   | Details   |
 | ----------- | ----------- | --------- |
