@@ -1,4 +1,4 @@
-## **users**
+## **Users**
 
 |Column Name  | Data Type   | Details   |
 | ----------- | ----------- | --------- |
@@ -9,7 +9,7 @@
 |createdAt | datetime | not null
 | updatedAt | datetime | not null
 
-## **shows**
+## **Shows**
 |Column Name  | Data Type   | Details   |
 | ----------- | ----------- | --------- |
 | id          | int         | not null, primary key |
@@ -21,7 +21,7 @@
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 
-## **showShelfs**
+## **ShowShelfs**
 |Column Name  | Data Type   | Details   |
 | ----------- | ----------- | --------- |
 | id          | int         | not null, primary key |
@@ -30,9 +30,9 @@
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 
-* userId references users table
+* userId references Users table
 
-## **reviews**
+## **Reviews**
 |Column Name  | Data Type   | Details   |
 | ----------- | ----------- | --------- |
 | id          | int         | not null, primary key |
@@ -43,8 +43,8 @@
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 
-* userId references users table
-* showId references shows table
+* userId references Users table
+* showId references Shows table
 
 ## **ratings**
 |Column Name  | Data Type   | Details   |
@@ -56,8 +56,8 @@
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 
-* userId references users table
-* showId references shows table
+* userId references Users table
+* showId references Shows table
 
 ## **showShelfsShows**
 |Column Name  | Data Type   | Details   |
@@ -68,7 +68,7 @@
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 
-* showShelfId references showShelfs table
-* showId references shows table
+* showShelfId references ShowShelfs table
+* showId references Shows table
 
 
