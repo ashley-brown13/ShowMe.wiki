@@ -63,12 +63,12 @@
 |Column Name  | Data Type   | Details   |
 | ----------- | ----------- | --------- |
 | id          | int         | not null, primary key |
-| showShelfId  | integer     | not null, foreign key  |
+| showShelvesId  | integer     | not null, foreign key  |
 | showId      | integer     | not null, foreign key |
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 
-* showShelfId references ShowShelfs table
+* showShelveId references ShowShelves table
 * showId references Shows table
 
 
