@@ -18,6 +18,7 @@
 | yearReleased | integer | not null
 | numberOfSeasons  | integer       | not null |      
 | genre      | string    | not null |
+| imageURL   | string    | not null |
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 
