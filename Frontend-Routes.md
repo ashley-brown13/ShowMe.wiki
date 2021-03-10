@@ -16,12 +16,11 @@ This page displays a signup form.
 * POST /signup
 
 ## /
-This page displays the ten top reviewed shows, as well as a navigation bar with login/signup or logout buttons. Each show has a rating and showshelves dropdown if it belongs to the currently logged in user. Logged in users can add or update their ratings and showshelves.
+This page displays the ten top reviewed shows, as well as a navigation bar with login/signup or logout buttons. Each show has a rating and ShowShelves dropdown if it belongs to the currently logged in user. Logged in users can add their ratings to shows and add their shows to ShowShelves.
 
 * GET /
 * POST /shows/:id/ratings
 * POST /showshelves
-* PUT /showshelves/:id
 
 ## /reviews
 This page displays a form with which a logged in user can craft a new Review, as well as a navigation bar with login/signup or logout buttons.
