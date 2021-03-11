@@ -28,12 +28,12 @@ This page displays a form with which a logged in user can craft a new Review, as
 * POST /reviews
 
 ## /reviews/:id
-This page displays individual Reviews with associated ratings, as well as a navigation bar with login/signup or logout buttons. If the logged in user owns the Review, this page also displays an update and delete button. 
+This page displays individual reviews with associated ratings, as well as a navigation bar with login/signup or logout buttons. If the logged in user owns the Review, this page also displays an update and delete button. 
 * GET /reviews/:id
 * PUT /reviews/:id/
 * DELETE /reviews/:id/
 
 ## /showshelves
-For a logged, in user, this page displays individual showshelves with a delete button, as well as a navigation bar with login/signup or logout buttons
+For a logged in user, this page displays a field to add a new showshelf and individual showshelves with associated delete buttons, as well as a navigation bar with login/signup and logout buttons.
 * GET /showshelves
 * DELETE /showshelves/:id
