@@ -17,8 +17,8 @@
 | synopsis      | text     | not null |
 | yearReleased | integer | not null
 | numberOfSeasons  | integer       | not null |      
-| genre      | string    | not null |
-| imageURL   | string    | not null |
+| genre      | string(255)    | not null |
+| imageURL   | string(255)    | not null |
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 | youtubeVideoURL | string(255) | | 
