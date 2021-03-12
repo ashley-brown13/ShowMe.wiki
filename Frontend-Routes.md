@@ -51,6 +51,6 @@ For a logged in user, this page displays a field to add a new showshelf and indi
 * GET /showShelves/:id(\\d+)
 * POST /showShelves/:id(\\d+)/shows/:showid(\\d+)
 
-## /showshelves
+## /search
 A logged in or logged out user is able to search for the title of TV show that they would like to access.
 * POST /search
