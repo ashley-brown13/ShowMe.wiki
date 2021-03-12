@@ -24,7 +24,7 @@ This will log a user out of the account they are currently in.
 * POST /users/logout
 
 ## /
-This page displays ten shows, as well as a navigation bar with login/signup or logout buttons. Each show has a rating and ShowShelves dropdown if it belongs to the currently logged in user. Logged in users can add their ratings to shows and add their shows to ShowShelves.
+This page displays twelve shows, as well as a navigation bar with login/signup or logout buttons. Each show has a rating and ShowShelves dropdown if it belongs to the currently logged in user. Logged in users can add their ratings to shows and add their shows to ShowShelves.
 
 * GET /
 * POST /shows/:id/ratings
