@@ -39,8 +39,6 @@ ShowMe, a Goodreads clone, is a website for users to explore television shows, r
 * Discussion of both challenges faced and the way the team solved them
 * Code snippets to highlight the best code
 
-## 8. Bonus Features
-* Users can use genre tags to help find shows of their liking.
 
 
 
