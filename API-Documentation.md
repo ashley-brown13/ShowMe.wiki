@@ -1,9 +1,9 @@
 # API-Routes
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
-# Rating
+# Ratings
 * A logged in user may add their rating to a show without causing a refresh/redirect.
-  * POST /api/shows/:id/rating
+  * POST /api/shows/:id/ratings
 
 # ShowShelves
 * A logged in user may add new shows to their ShowShelves without causing a refresh/redirect.
