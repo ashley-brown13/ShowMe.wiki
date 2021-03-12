@@ -2,7 +2,7 @@
 
 |Column Name  | Data Type   | Details   |
 | ----------- | ----------- | --------- |
-| id          | int         | not null, primary key |
+| id          | integer         | not null, primary key |
 | fullName   | string(50)      | not null          |
 | email      | string(50)     | not null, unique |
 | hashedPassword | string.binary | not null
@@ -12,7 +12,7 @@
 ## **Shows**
 |Column Name  | Data Type   | Details   |
 | ----------- | ----------- | --------- |
-| id          | int         | not null, primary key |
+| id          | integer     | not null, primary key |
 | title   | string(70)      | not null, unique          |
 | synopsis      | text     | not null |
 | yearReleased | integer | not null
@@ -26,7 +26,7 @@
 ## **ShowShelves**
 |Column Name  | Data Type   | Details   |
 | ----------- | ----------- | --------- |
-| id          | int         | not null, primary key |
+| id          | integer         | not null, primary key |
 | title   | string(30)      | not null          |
 | userId      | integer     | not null, foreign key |
 | createdAt | datetime | not null |
@@ -37,7 +37,7 @@
 ## **Reviews**
 |Column Name  | Data Type   | Details   |
 | ----------- | ----------- | --------- |
-| id          | int         | not null, primary key |
+| id          | integer         | not null, primary key |
 | title   | string(50)      | not null          |
 | comment   | text     | not null         |
 | userId      | integer     | not null, foreign key |
@@ -51,7 +51,7 @@
 ## **ratings**
 |Column Name  | Data Type   | Details   |
 | ----------- | ----------- | --------- |
-| id          | int         | not null, primary key |
+| id          | integer     | not null, primary key |
 | rating  | integer     | not null          |
 | userId      | integer     | not null, foreign key |
 | showId      | integer     | not null, foreign key |
@@ -64,7 +64,7 @@
 ## **showShelvesShows**
 |Column Name  | Data Type   | Details   |
 | ----------- | ----------- | --------- |
-| id          | int         | not null, primary key |
+| id          | integer       | not null, primary key |
 | showShelvesId  | integer     | not null, foreign key  |
 | showId      | integer     | not null, foreign key |
 | createdAt | datetime | not null |
