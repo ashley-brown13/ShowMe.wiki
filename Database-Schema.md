@@ -48,7 +48,7 @@
 * userId references Users table
 * showId references Shows table
 
-## **ratings**
+## **Ratings**
 |Column Name  | Data Type   | Details   |
 | ----------- | ----------- | --------- |
 | id          | integer     | not null, primary key |
@@ -61,7 +61,7 @@
 * userId references Users table
 * showId references Shows table
 
-## **showShelvesShows**
+## **ShowShelvesShows**
 |Column Name  | Data Type   | Details   |
 | ----------- | ----------- | --------- |
 | id          | integer       | not null, primary key |
