@@ -17,10 +17,12 @@ This page displays a signup form.
 
 ## /users/demo
 Allows a user to login and interact with the site as a demo user.
+
 * POST /users/demo
 
 ## /users/logout
 This will log a user out of the account they are currently in.
+
 * POST /users/logout
 
 ## /
@@ -40,17 +42,21 @@ This page displays a form with which a logged in user can craft a new Review, as
 * GET /shows/:id(\\d+)/reviews
 * POST /shows/:id(\\d+)/reviews
 
-## /reviews/:id
+## /reviews/:id(\\d+)
 This page displays individual reviews with associated ratings, as well as a navigation bar with login/signup or logout buttons. If the logged in user owns the Review, this page also displays an update and delete button. 
+
 * GET /reviews/:id(\\d+)
+* POST /reviews/:id(\\d+)
 
 
 ## /showshelves
-For a logged in user, this page displays a field to add a new showshelf and individual showshelves with associated delete buttons, as well as a navigation bar with login/signup and logout buttons.
+For a logged in user, this page displays a field to add a new showshelf and individual showshelves with associated delete buttons, as well as a navigation bar with login/signup and logout/my showShelves buttons.
+
 * GET /showshelves
 * GET /showShelves/:id(\\d+)
 * POST /showShelves/:id(\\d+)/shows/:showid(\\d+)
 
 ## /search
 A logged in or logged out user is able to search for the title of TV show that they would like to access.
+
 * POST /search
