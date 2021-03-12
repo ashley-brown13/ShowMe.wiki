@@ -14,8 +14,8 @@ ShowMe, a Goodreads clone, is a website for users to explore television shows, r
 * All users can view shows available.
 * All users can preview the show through YouTube API connection.
 
-## 4. Showshelves
-* Logged in users can save their want to watch, currently watched, and previously watched to their Showshelf.
+## 4. ShowShelves
+* Logged in users can save their want to watch, currently watched, and previously watched to their ShowShelf.
 * Logged in users can create multiple shelves.
 
 ## 5. Reviews
@@ -26,7 +26,7 @@ ShowMe, a Goodreads clone, is a website for users to explore television shows, r
 
 ## 6. Watched Status
 * Logged in users have access to mark shows as: watched, watching, or want to watch.
-* Read status is saved in desired Showshelf for logged in users.
+* Watch status is saved in desired ShowShelf for logged in users.
 
 ## 7. Production README
 * Brief explanation of what the app is and does.
