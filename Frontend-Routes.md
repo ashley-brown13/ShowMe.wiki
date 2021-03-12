@@ -4,8 +4,8 @@
 This page displays a log in form
 ### **Log in page**
 
-* GET /login
-* POST /login
+* GET /users/login
+* POST /users/login
 
 ## **/signup**
 This page displays a signup form.
