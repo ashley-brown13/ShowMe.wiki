@@ -65,7 +65,7 @@
 |Column Name  | Data Type   | Details   |
 | ----------- | ----------- | --------- |
 | id          | integer       | not null, primary key |
-| showShelvesId  | integer     | not null, foreign key  |
+| showShelfId  | integer     | not null, foreign key  |
 | showId      | integer     | not null, foreign key |
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
