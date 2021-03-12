@@ -21,6 +21,7 @@
 | imageURL   | string    | not null |
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
+| youtubeVideoURL | string(255) | | 
 
 ## **ShowShelves**
 |Column Name  | Data Type   | Details   |
