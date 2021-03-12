@@ -12,11 +12,11 @@ This page displays a signup form.
 
 ### **Sign up page**
 
-* GET /signup
-* POST /signup
+* GET /users/signup
+* POST /users/signup
 
 ## /
-This page displays the ten top reviewed shows, as well as a navigation bar with login/signup or logout buttons. Each show has a rating and ShowShelves dropdown if it belongs to the currently logged in user. Logged in users can add their ratings to shows and add their shows to ShowShelves.
+This page displays ten shows, as well as a navigation bar with login/signup or logout buttons. Each show has a rating and ShowShelves dropdown if it belongs to the currently logged in user. Logged in users can add their ratings to shows and add their shows to ShowShelves.
 
 * GET /
 * POST /shows/:id/ratings
@@ -37,3 +37,7 @@ This page displays individual reviews with associated ratings, as well as a navi
 For a logged in user, this page displays a field to add a new showshelf and individual showshelves with associated delete buttons, as well as a navigation bar with login/signup and logout buttons.
 * GET /showshelves
 * DELETE /showshelves/:id
+
+## /users/demo
+Allows a user to login and interact with the site as a demo user.
+* POST /users/demo
