@@ -9,7 +9,7 @@ This web app uses the following API routes to dynamically update the page to cre
 * A logged in user may add new shows to their ShowShelves without causing a refresh/redirect.
   * POST /api/showshelves/:id(\\d+)
 
-#Reviews
+# Reviews
 * A logged in user may edit or delete a review of a show that they have previously posted without causing a refresh/redirect.
  * DELETE /api/reviews/:id(\\d+)
  * PATCH /api/reviews/:id(\\d+)
