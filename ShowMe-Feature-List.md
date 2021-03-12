@@ -5,8 +5,7 @@ ShowMe, a Goodreads clone, is a website for users to explore television shows, r
 * Users can sign up, log in, and log out
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in (like reviewing and storing your watchlist).
-* Logged in users are directed to their profile page.
-* Logged out users are directed to a page displaying the home page.
+* Logged in and logged out users are directed the home page.
 
 ## 2. Hosting on Heroku
 
