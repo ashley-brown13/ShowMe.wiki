@@ -26,7 +26,7 @@ ShowMe, a Goodreads clone, is a website for users to explore television shows, r
 * All users can see average score.
 
 ## 6. Watched Status
-* Logged in users have access to mark shows as: watched, currently watching, or want to watch.
+* Logged in users have access to mark shows as: watched, watching, or want to watch.
 * Read status is saved in desired Showshelf for logged in users.
 
 ## 7. Production README
