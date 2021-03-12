@@ -30,18 +30,27 @@ This page displays ten shows, as well as a navigation bar with login/signup or l
 * POST /shows/:id/ratings
 * POST /showshelves
 
-## /reviews
+## /shows/:id(\\d+)
+This page displays the information of an individual show with the associated ratings and reviews.
+* GET /shows/:id(\\d+)
+
+## /shows/:id(\\d+)/reviews
 This page displays a form with which a logged in user can craft a new Review, as well as a navigation bar with login/signup or logout buttons.
 
-* POST /reviews
+* GET /shows/:id(\\d+)/reviews
+* POST /shows/:id(\\d+)/reviews
 
 ## /reviews/:id
 This page displays individual reviews with associated ratings, as well as a navigation bar with login/signup or logout buttons. If the logged in user owns the Review, this page also displays an update and delete button. 
-* GET /reviews/:id
-* PUT /reviews/:id/
-* DELETE /reviews/:id/
+* GET /reviews/:id(\\d+)
+
 
 ## /showshelves
 For a logged in user, this page displays a field to add a new showshelf and individual showshelves with associated delete buttons, as well as a navigation bar with login/signup and logout buttons.
 * GET /showshelves
-* DELETE /showshelves/:id
+* GET /showShelves/:id(\\d+)
+* POST /showShelves/:id(\\d+)/shows/:showid(\\d+)
+
+## /showshelves
+A logged in or logged out user is able to search for the title of TV show that they would like to access.
+* POST /search
